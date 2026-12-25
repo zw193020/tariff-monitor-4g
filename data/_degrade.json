@@ -33,7 +33,10 @@
     "rounds": 0
   },
   "hainan": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 628,
+    "last_old": 936,
+    "updated": "2026-12-25 15:26:42"
   },
   "hebei": {
     "rounds": 0
@@ -45,10 +48,16 @@
     "rounds": 0
   },
   "jiangsu": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 1188,
+    "last_old": 1765,
+    "updated": "2026-12-25 15:26:42"
   },
   "jiangxi": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 668,
+    "last_old": 2358,
+    "updated": "2026-12-25 15:26:42"
   },
   "jilin": {
     "rounds": 0
@@ -69,7 +78,10 @@
     "rounds": 0
   },
   "shandong": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 1305,
+    "last_old": 2027,
+    "updated": "2026-12-25 15:26:42"
   },
   "shanghai": {
     "rounds": 0

@@ -1,6 +1,9 @@
 {
   "hunan": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 804,
+    "last_old": 1469,
+    "updated": "2026-12-26 15:27:47"
   },
   "henan": {
     "rounds": 0
@@ -21,7 +24,10 @@
     "rounds": 0
   },
   "gansu": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 1001,
+    "last_old": 1432,
+    "updated": "2026-12-26 15:27:47"
   },
   "guangdong": {
     "rounds": 0
@@ -45,13 +51,19 @@
     "rounds": 0
   },
   "jiangsu": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 1113,
+    "last_old": 1765,
+    "updated": "2026-12-26 15:27:47"
   },
   "jiangxi": {
     "rounds": 0
   },
   "jilin": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 50,
+    "last_old": 945,
+    "updated": "2026-12-26 15:27:47"
   },
   "liaoning": {
     "rounds": 0
@@ -75,7 +87,10 @@
     "rounds": 0
   },
   "shanxi": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 657,
+    "last_old": 1393,
+    "updated": "2026-12-26 15:27:47"
   },
   "sichuan": {
     "rounds": 0

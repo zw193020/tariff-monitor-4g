@@ -33,7 +33,10 @@
     "rounds": 0
   },
   "hainan": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 622,
+    "last_old": 936,
+    "updated": "2026-12-27 15:05:34"
   },
   "hebei": {
     "rounds": 0
@@ -42,7 +45,10 @@
     "rounds": 0
   },
   "hubei": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 646,
+    "last_old": 1204,
+    "updated": "2026-12-27 15:05:34"
   },
   "jiangsu": {
     "rounds": 0

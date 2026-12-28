@@ -3,10 +3,10 @@
     "rounds": 0
   },
   "henan": {
-    "rounds": 1,
-    "last_new": 2295,
+    "rounds": 2,
+    "last_new": 411,
     "last_old": 3850,
-    "updated": "2026-12-28 16:01:52"
+    "updated": "2026-12-29 07:25:42"
   },
   "quanguo": {
     "rounds": 0
@@ -24,7 +24,10 @@
     "rounds": 0
   },
   "gansu": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 1001,
+    "last_old": 1432,
+    "updated": "2026-12-29 07:25:42"
   },
   "guangdong": {
     "rounds": 0
@@ -90,7 +93,10 @@
     "rounds": 0
   },
   "xizang": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 170,
+    "last_old": 672,
+    "updated": "2026-12-29 07:25:42"
   },
   "yunnan": {
     "rounds": 0

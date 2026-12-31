@@ -1,6 +1,9 @@
 {
   "hunan": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 1036,
+    "last_old": 1487,
+    "updated": "2027-01-01 04:32:13"
   },
   "henan": {
     "rounds": 0
@@ -84,7 +87,10 @@
     "rounds": 0
   },
   "xinjiang": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 735,
+    "last_old": 1302,
+    "updated": "2027-01-01 04:32:13"
   },
   "xizang": {
     "rounds": 0

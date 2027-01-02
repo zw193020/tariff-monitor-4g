@@ -1,9 +1,6 @@
 {
   "hunan": {
-    "rounds": 0,
-    "accepted": "2027-01-02 04:52:46",
-    "from": 1487,
-    "to": 1037
+    "rounds": 0
   },
   "henan": {
     "rounds": 0
@@ -39,7 +36,10 @@
     "rounds": 0
   },
   "hebei": {
-    "rounds": 0
+    "rounds": 1,
+    "last_new": 934,
+    "last_old": 2261,
+    "updated": "2027-01-02 15:40:20"
   },
   "heilongjiang": {
     "rounds": 0
@@ -87,10 +87,7 @@
     "rounds": 0
   },
   "xinjiang": {
-    "rounds": 0,
-    "accepted": "2027-01-02 04:52:46",
-    "from": 1302,
-    "to": 735
+    "rounds": 0
   },
   "xizang": {
     "rounds": 0
